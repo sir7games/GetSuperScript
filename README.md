@@ -1,6 +1,6 @@
 # GetSuperScript
 
-### .NET SDK 10.0 IS REQUIRED TO RUN GetSuperScript FROM SOURCE. YOU MAY ONLY RUN THE EXECUTABLE FILE IF YOU DO NOT HAVE .NET 10
+### .NET SDK 10.0 IS REQUIRED TO RUN GetSuperScript FROM SOURCE. YOU MAY ONLY RUN THE EXECUTABLE FILE(located in the /"executable" folder under the name "GetSuperScript.exe") IF YOU DO NOT HAVE .NET 10
 
 ## INFO
  - C# console application 
